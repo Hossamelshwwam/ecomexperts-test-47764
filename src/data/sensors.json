@@ -1,0 +1,50 @@
+[
+  {
+    "id": "motion-sensor",
+    "category": "sensors",
+    "name": "Wyze Sense Motion Sensor",
+    "description": "Detect movement around your home.",
+    "image": "motion-sensor.png",
+    "quantity": {
+      "value": 0
+    },
+    "price": {
+      "current": 29.99
+    }
+  },
+  {
+    "id": "sense-hub",
+    "category": "sensors",
+    "name": "Wyze Sense Hub",
+    "description": "Connect compatible Wyze Sense sensors to your system.",
+    "image": "sense-hub.png",
+    "quantity": {
+      "value": 0
+    },
+    "price": {
+      "current": 29.92
+    }
+  },
+  {
+    "id": "sample-entry-sensor",
+    "category": "sensors",
+    "name": "Door and Window Sensor",
+    "description": "An example sensor for detecting when a door or window opens.",
+    "quantity": {
+      "value": 0
+    },
+    "price": {
+      "current": 14.99
+    },
+    "variants": [
+      {
+        "id": "sample-entry-sensor-white",
+        "label": "White"
+      },
+      {
+        "id": "sample-entry-sensor-black",
+        "label": "Black"
+      }
+    ]
+  }
+]

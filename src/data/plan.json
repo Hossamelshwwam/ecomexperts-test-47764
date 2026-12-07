@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cam-unlimited",
+    "category": "plan",
+    "name": "Cam Unlimited",
+    "description": "A protection plan for your cameras.",
+    "image": "cam-unlimited.svg",
+    "quantity": {
+      "value": 0
+    },
+    "price": {
+      "current": 9.99,
+      "original": 12.99,
+      "interval": "month"
+    }
+  },
+  {
+    "id": "sample-basic-plan",
+    "category": "plan",
+    "name": "Basic Camera Plan",
+    "description": "An example plan for a single camera.",
+    "quantity": {
+      "value": 0
+    },
+    "price": {
+      "current": 3.99,
+      "interval": "month"
+    }
+  }
+]

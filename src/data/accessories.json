@@ -1,0 +1,37 @@
+[
+  {
+    "id": "microsd",
+    "category": "accessories",
+    "name": "Wyze MicroSD Card (256GB)",
+    "description": "Add local storage to a compatible camera.",
+    "image": "microsd.png",
+    "quantity": {
+      "value": 0
+    },
+    "price": {
+      "current": 20.98
+    }
+  },
+  {
+    "id": "sample-camera-mount",
+    "category": "accessories",
+    "name": "Camera Mount Kit",
+    "description": "An example mounting kit for a camera.",
+    "quantity": {
+      "value": 0
+    },
+    "price": {
+      "current": 12.99
+    },
+    "variants": [
+      {
+        "id": "sample-camera-mount-wall",
+        "label": "Wall"
+      },
+      {
+        "id": "sample-camera-mount-ceiling",
+        "label": "Ceiling"
+      }
+    ]
+  }
+]

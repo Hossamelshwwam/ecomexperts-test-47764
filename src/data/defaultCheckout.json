@@ -1,0 +1,36 @@
+{
+  "cameras": [
+    {
+      "id": "cam-v4",
+      "variantId": "cam-v4-white",
+      "count": 1
+    },
+    {
+      "id": "cam-pan",
+      "variantId": "cam-pan-white",
+      "count": 2
+    }
+  ],
+  "sensors": [
+    {
+      "id": "motion-sensor",
+      "count": 2
+    },
+    {
+      "id": "sense-hub",
+      "count": 1
+    }
+  ],
+  "accessories": [
+    {
+      "id": "microsd",
+      "count": 2
+    }
+  ],
+  "plan": [
+    {
+      "id": "cam-unlimited",
+      "count": 1
+    }
+  ]
+}

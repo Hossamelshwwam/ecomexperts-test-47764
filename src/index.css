@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Gilroy Italic";
+  src: local("Gilroy Regular Italic"), local("Gilroy-RegularItalic");
+  font-style: italic;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: Gilroy;
+  src: url("/assets/gilroy-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Gilroy;
+  src: url("/assets/gilroy-medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Gilroy;
+  src: url("/assets/gilroy-semibold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Gilroy;
+  src: url("/assets/gilroy-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --breakpoint-xs: 390px;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
+
+  --font-gilroy: Gilroy, "Century Gothic", Arial, sans-serif;
+  --font-gilroy-italic:
+    "Gilroy Italic", Gilroy, "Century Gothic", Arial, sans-serif;
+  --font-checkout: "TT Norms Pro", Gilroy, "Century Gothic", Arial, sans-serif;
+
+  --color-bundle-obsidian: #0b0d10;
+  --color-bundle-ink: #1f1f1f;
+  --color-bundle-purple: #4e2fd2;
+  --color-bundle-gray-200: #f0f4f7;
+  --color-bundle-gray-300: #e6ebf0;
+  --color-bundle-gray-400: #ced6de;
+  --color-bundle-gray-500: #a8b2bd;
+  --color-bundle-gray-600: #6f7882;
+  --color-bundle-fill: #edf4ff;
+  --color-bundle-label: #484848;
+  --color-bundle-price: #575757;
+  --color-bundle-compare: #d8392b;
+  --color-bundle-teal: #0aa288;
+  --color-bundle-link: #00e;
+  --color-bundle-locked: #f1f1f2;
+  --color-bundle-selection: rgb(78 47 210 / 70%);
+  --color-bundle-variant-fill: rgb(29 240 187 / 4%);
+}
+
+@layer base {
+  body {
+    @apply bg-white font-gilroy text-bundle-obsidian;
+    font-synthesis: none;
+  }
+}

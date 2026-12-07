@@ -1,0 +1,18 @@
+{
+  "free": {
+    "id": "free-shipping",
+    "name": "Free Shipping",
+    "image": "fast-shipping.svg",
+    "price": {
+      "current": 0
+    }
+  },
+  "default": {
+    "id": "shipping",
+    "name": "Shipping",
+    "image": "fast-shipping.svg",
+    "price": {
+      "current": 50
+    }
+  }
+}
